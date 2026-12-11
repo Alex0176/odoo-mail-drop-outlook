@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.mail_drop_outlook</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="mail.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <block id="emails" position="after">
+                <block title="E-mail files (drag and drop)" name="mail_drop_outlook">
+                    <setting string="Visibility" help="Who sees e-mails added to a record by drag and drop">
+                        <field name="mail_drop_visibility"/>
+                    </setting>
+                    <setting string="Signature images"
+                             help="Small images in signatures (logos, seals, icons) are left out">
+                        <div><field name="mail_drop_keep_logos"/><label for="mail_drop_keep_logos" class="ms-1"/></div>
+                        <div invisible="mail_drop_keep_logos">
+                            <div><label for="mail_drop_logo_max_kb" class="me-2"/><field name="mail_drop_logo_max_kb" class="oe_inline"/></div>
+                            <div><label for="mail_drop_logo_max_width" class="me-2"/><field name="mail_drop_logo_max_width" class="oe_inline"/></div>
+                            <div><label for="mail_drop_logo_max_height" class="me-2"/><field name="mail_drop_logo_max_height" class="oe_inline"/></div>
+                            <div><label for="mail_drop_icon_max_px" class="me-2"/><field name="mail_drop_icon_max_px" class="oe_inline"/></div>
+                        </div>
+                    </setting>
+                    <setting string="Quoted history"
+                             help="Quoted messages are left out only if their text is already in the log">
+                        <div><field name="mail_drop_keep_quotes"/><label for="mail_drop_keep_quotes" class="ms-1"/></div>
+                        <div invisible="mail_drop_keep_quotes">
+                            <label for="mail_drop_quote_min_chars" class="me-2"/><field name="mail_drop_quote_min_chars" class="oe_inline"/>
+                        </div>
+                    </setting>
+                    <setting string="Limits" help="Larger e-mail files are refused">
+                        <div><label for="mail_drop_max_mb" class="me-2"/><field name="mail_drop_max_mb" class="oe_inline"/></div>
+                        <div><label for="mail_drop_max_attachments" class="me-2"/><field name="mail_drop_max_attachments" class="oe_inline"/></div>
+                    </setting>
+                </block>
+            </block>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,288 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mail_drop_outlook
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 10:00+0000\n"
+"PO-Revision-Date: 2026-12-11 10:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid ""
+"%(file)s could not be read as an e-mail. It was attached as an ordinary "
+"file."
+msgstr "%(file)s konnte nicht als E-Mail gelesen werden und wurde als gewöhnliche Datei angehängt."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "%(file)s is already in the log of this record (message of %(date)s)."
+msgstr "%(file)s ist bereits im Verlauf dieses Datensatzes (Nachricht vom %(date)s)."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "%(file)s is already in the log of this record."
+msgstr "%(file)s ist bereits im Verlauf dieses Datensatzes."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "%(file)s is larger than %(size)s MB and was not added."
+msgstr "%(file)s ist größer als %(size)s MB und wurde nicht hinzugefügt."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "%(file)s was added to the log."
+msgstr "%(file)s wurde dem Verlauf hinzugefügt."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "%(file)s was not added: %(reason)s."
+msgstr "%(file)s wurde nicht hinzugefügt: %(reason)s."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "(no new text)"
+msgstr "(kein neuer Text)"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid ""
+"Attention: embedded Outlook objects could not be extracted. Please check the"
+" original."
+msgstr "Achtung: Eingebettete Outlook-Objekte konnten nicht ausgelesen werden. Bitte das Original prüfen."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid ""
+"Attention: the formatted text could not be read completely. Please check the"
+" original."
+msgstr "Achtung: Der formatierte Text konnte nicht vollständig gelesen werden. Bitte das Original prüfen."
+
+#. module: mail_drop_outlook
+#: model:ir.model,name:mail_drop_outlook.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfigurationseinstellungen"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_mail_message__display_name
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_mail_mail__mail_drop_key
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_mail_message__mail_drop_key
+msgid "Dropped E-Mail"
+msgstr "Abgelegte E-Mail"
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "E-mail files (drag and drop)"
+msgstr "E-Mail-Dateien (Drag & Drop)"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "E-mails cannot be added here."
+msgstr "Hier können keine E-Mails hinzugefügt werden."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "Earlier correspondence, already in this log, was left out."
+msgstr "Früherer Schriftverkehr, der bereits in diesem Verlauf steht, wurde weggelassen."
+
+#. module: mail_drop_outlook
+#: model:ir.model,name:mail_drop_outlook.model_mail_thread
+msgid "Email Thread"
+msgstr "E-Mail-Thread"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_mail_message__id
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_mail_thread__id
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_icon_max_px
+msgid "Icons: up to (px)"
+msgstr "Symbole: bis (px)"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields.selection,name:mail_drop_outlook.selection__res_config_settings__mail_drop_visibility__note
+msgid "Internal (like a log note)"
+msgstr "Intern (wie eine Notiz)"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "Invalid file content."
+msgstr "Ungültiger Dateiinhalt."
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_keep_quotes
+msgid "Keep quoted history"
+msgstr "Zitierten Verlauf behalten"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_keep_logos
+msgid "Keep signature images"
+msgstr "Signaturbilder behalten"
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Larger e-mail files are refused"
+msgstr "Größere E-Mail-Dateien werden abgelehnt"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields.selection,name:mail_drop_outlook.selection__res_config_settings__mail_drop_visibility__comment
+msgid "Like a message (visible to portal users of the record)"
+msgstr "Wie eine Nachricht (für Portalbenutzer des Datensatzes sichtbar)"
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Limits"
+msgstr "Grenzen"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_max_attachments
+msgid "Maximum attachments per e-mail"
+msgstr "Höchstzahl Anhänge je E-Mail"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_max_mb
+msgid "Maximum e-mail file size (MB)"
+msgstr "Maximale Größe einer E-Mail-Datei (MB)"
+
+#. module: mail_drop_outlook
+#: model:ir.model,name:mail_drop_outlook.model_mail_message
+msgid "Message"
+msgstr "Nachricht"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,help:mail_drop_outlook.field_mail_mail__mail_drop_key
+#: model:ir.model.fields,help:mail_drop_outlook.field_mail_message__mail_drop_key
+msgid "Message-ID of an e-mail file added by drag and drop."
+msgstr "Message-ID einer per Drag & Drop hinzugefügten E-Mail-Datei."
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "Only internal users can add e-mails."
+msgstr "Nur interne Benutzer können E-Mails hinzufügen."
+
+#. module: mail_drop_outlook
+#. odoo-javascript
+#: code:addons/mail_drop_outlook/static/src/js/chatter_drop.js:0
+msgid "Please add at most %s e-mails at once. %s was skipped."
+msgstr "Bitte höchstens %s E-Mails auf einmal hinzufügen. %s wurde übersprungen."
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Quoted history"
+msgstr "Zitierter Verlauf"
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Quoted messages are left out only if their text is already in the log"
+msgstr "Zitierte Nachrichten werden nur weggelassen, wenn ihr Text bereits im Verlauf steht"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "Quoted passages already in the log left out: %s"
+msgstr "Weggelassene Zitate, die schon im Verlauf stehen: %s"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_quote_min_chars
+msgid "Quoted text: minimum characters"
+msgstr "Zitierter Text: Mindestzeichenzahl"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_logo_max_kb
+msgid "Signature image: up to KB"
+msgstr "Signaturbild: bis KB"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_logo_max_height
+msgid "Signature image: up to height (px)"
+msgstr "Signaturbild: bis Höhe (px)"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_logo_max_width
+msgid "Signature image: up to width (px)"
+msgstr "Signaturbild: bis Breite (px)"
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Signature images"
+msgstr "Signaturbilder"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "Signature images left out: %s"
+msgstr "Weggelassene Signaturbilder: %s"
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Small images in signatures (logos, seals, icons) are left out"
+msgstr "Kleine Bilder in Signaturen (Logos, Siegel, Symbole) werden weggelassen"
+
+#. module: mail_drop_outlook
+#: model:ir.model.constraint,message:mail_drop_outlook.constraint_mail_message_mail_drop_unique
+msgid "This e-mail is already in the log of this record."
+msgstr "Diese E-Mail ist bereits im Verlauf dieses Datensatzes."
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Visibility"
+msgstr "Sichtbarkeit"
+
+#. module: mail_drop_outlook
+#: model:ir.model.fields,field_description:mail_drop_outlook.field_res_config_settings__mail_drop_visibility
+msgid "Visibility of dropped e-mails"
+msgstr "Sichtbarkeit abgelegter E-Mails"
+
+#. module: mail_drop_outlook
+#: model_terms:ir.ui.view,arch_db:mail_drop_outlook.res_config_settings_view_form
+msgid "Who sees e-mails added to a record by drag and drop"
+msgstr "Wer die per Drag & Drop hinzugefügten E-Mails sieht"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "it contains too many nested messages"
+msgstr "sie enthält zu viele verschachtelte Nachrichten"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "it has too many attachments"
+msgstr "sie hat zu viele Anhänge"
+
+#. module: mail_drop_outlook
+#. odoo-python
+#: code:addons/mail_drop_outlook/models/mail_thread.py:0
+msgid "its content is too large"
+msgstr "ihr Inhalt ist zu groß"
